@@ -86,6 +86,30 @@ export const EXPERIENCES: Experience[] = [
             color: "#FCF6E1",
         },
     },
+    {
+        company: "Huawei Canada",
+        role: "Compiler Engineering Co-op",
+        team: "Heterogeneous Compiler Lab",
+        start: WINTER_START(2027),
+        end: WINTER_END(2027),
+        img: "/huawei-com-logo.png",
+        style: {
+            backgroundColor: "#000000",
+            color: "#FCF6E1",
+        },
+    },
+    // {
+    //     company: "TBD",
+    //     role: "TBD",
+    //     team: "TBD",
+    //     start: SPRING_START(2027),
+    //     end: SPRING_END(2027),
+    //     img: "",
+    //     style: {
+    //         backgroundColor: "#000000",
+    //         color: "#FFFFFF",
+    //     },
+    // },
 ]
 
 export const SCHOOL_TERMS: Experience[] = [
@@ -150,13 +174,14 @@ export const SCHOOL_TERMS: Experience[] = [
         },
     },
     {
-        company: "UWaterloo Academic Term",
-        role: "4A",
-        start: FALL_START(2027),
+        company: "National University of Singapore",
+        role: "Exchange Term",
+        start: new Date(2027, 7, 1), // August 2027
         end:   FALL_END(2027),
-        img: "/uwaterloo-logo.png",
+        img: "/nus-edu-sg-logo.png",
         style: {
-            backgroundColor: "#FED34C",
+            backgroundColor: "#003D7C",
+            color: "#FCF6E1",
         },
     },
     {
